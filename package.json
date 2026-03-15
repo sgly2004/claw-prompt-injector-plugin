@@ -1,0 +1,9 @@
+{
+  "name": "prompt-injector",
+  "version": "1.0.0",
+  "description": "OpenClaw plugin to inject custom prompts before message send",
+  "main": "index.ts",
+  "keywords": ["openclaw", "plugin", "prompt"],
+  "author": "",
+  "license": "MIT"
+}
